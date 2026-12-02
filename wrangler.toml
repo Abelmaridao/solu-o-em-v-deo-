@@ -1,0 +1,11 @@
+name = "solucao-video"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# As chaves NUNCA vão aqui dentro (este ficheiro é público no GitHub).
+# Depois de instalares o wrangler (npm i -g wrangler) e fazeres "wrangler login",
+# configura-as com:
+#   wrangler secret put ANTHROPIC_API_KEY
+#   wrangler secret put DID_API_KEY
+# e publica com:
+#   wrangler deploy
